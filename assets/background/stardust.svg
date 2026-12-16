@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560">
+  <defs>
+    <path id="dust" d="M6 74h.1M35 30h.1M98 45h.1M137 8h.1M163 99h.1M57 137h.1M182 164h.1M41 201h.1M94 183h.1M134 207h.1M197 27h.1M226 128h.1M233 211h.1M270 70h.1M303 35h.1M332 146h.1M252 183h.1M289 221h.1M316 101h.1M325 239h.1M203 271h.1M115 115h.1M79 244h.1M17 239h.1M357 17h.1M356 176h.1M247 34h.1M281 162h.1M11 159h.1M100 64h.1M173 235h.1M156 141h.1"/>
+    <path id="spark" d="M0-6Q.6-.8 5 0Q.6.8 0 6Q-.6.8-5 0Q-.6-.8 0-6" fill="#def0ff"/>
+  </defs>
+  <g stroke-linecap="round" stroke="#bedbff" stroke-width="1.6" opacity=".47">
+    <use href="#dust"/>
+    <use href="#dust" transform="translate(758 280) rotate(180)" stroke-width="1.1"/>
+    <use href="#dust" transform="translate(2 558) scale(1 -1)" stroke-width="1.2"/>
+    <use href="#dust" transform="translate(770 292) scale(-1 .96)"/>
+  </g>
+  <g stroke-linecap="round" stroke="#d8eeff" opacity=".84" stroke-width="2.2">
+    <path d="M48 94h.1M282 50h.1M217 353h.1M649 50h.1M142 402h.1M744 341h.1M595 228h.1M387 145h.1M422 463h.1M305 305h.1M506 372h.1M658 489h.1"/>
+  </g>
+  <g opacity=".8"><use href="#spark" x="29" y="326"/><use href="#spark" x="538" y="93"/><use href="#spark" x="357" y="522"/></g>
+</svg>

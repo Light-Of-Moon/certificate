@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1280" viewBox="0 0 1440 1280">
+  <defs>
+    <linearGradient id="light" x2="1" y2=".5">
+      <stop stop-color="#89d9ff" stop-opacity=".46"/>
+      <stop offset=".45" stop-color="#92bdff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#c9baff" stop-opacity=".4"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#e7f7ff" stop-opacity=".86"/>
+      <stop offset=".16" stop-color="#88cfff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#6eaaff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="star">
+      <circle r="23" fill="url(#halo)"/>
+      <path d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#ecfaff"/>
+    </g>
+  </defs>
+  <g stroke="url(#light)" stroke-width="1" fill="none" opacity=".65">
+    <path d="M-120 175Q460 1420 1620 448"/>
+    <path d="M-120 195Q420 1478 1620 500" stroke-dasharray="2 7"/>
+    <path d="M-240 1130Q1250 1600 1550 94"/>
+    <path d="M-270 1100Q1250 1630 1600 50" opacity=".55"/>
+  </g>
+  <use href="#star" x="49" y="473"/>
+  <use href="#star" x="1378" y="626"/>
+  <use href="#star" x="121" y="1218"/>
+  <use href="#star" x="1007" y="822" opacity=".65"/>
+  <g opacity=".52" fill="#b2dbff">
+    <path d="M17 863 69 788 47 733 96 686 182 694M1308 138 1394 182 1348 238 1411 287 1433 251" stroke="#779ccf" stroke-width=".9" fill="none"/>
+    <circle cx="17" cy="863" r="2"/><circle cx="69" cy="788" r="3"/><circle cx="47" cy="733" r="2"/>
+    <circle cx="96" cy="686" r="3"/><circle cx="182" cy="694" r="2"/>
+    <circle cx="1308" cy="138" r="2"/><circle cx="1394" cy="182" r="3"/><circle cx="1348" cy="238" r="2"/>
+    <circle cx="1411" cy="287" r="3"/><circle cx="1433" cy="251" r="2"/>
+  </g>
+</svg>
